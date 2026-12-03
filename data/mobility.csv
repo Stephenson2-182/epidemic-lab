@@ -1,0 +1,7 @@
+source,target,weight
+Rabat,Casablanca,0.02
+Rabat,Fes,0.01
+Casablanca,Fes,0.015
+Casablanca,Marrakech,0.01
+Fes,Marrakech,0.02
+Marrakech,Agadir,0.005
